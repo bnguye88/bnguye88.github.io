@@ -51,7 +51,7 @@
     <h2>Storage and retention</h2>
     <p>
       Account addresses, refresh tokens and OAuth client settings are stored
-      locally in an encrypted file protected using macOS Keychain. The app
+      locally in an encrypted file protected by your master password using scrypt and AES-256-GCM. The app
       processes messages in memory and does not maintain a local mail archive.
       Your original mail and sent messages remain in Gmail.
     </p>
